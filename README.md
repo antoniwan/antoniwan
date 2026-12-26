@@ -5,10 +5,21 @@
 
 Technical program manager by day. The rest of the time I make games and small tools: I make the calls, and AI agents write the code. I write at [Notes](https://notes.antoniwan.online), which now has a [Field Guide](https://notes.antoniwan.online/field-guide), short entries on concepts, values, and beliefs. From Puerto Rico.
 
+Games:
+
 - [Lifesworn](https://lifesworn.com): a 3D action RPG where you make your own champion. Coming to Steam, with a demo
-- [Uplift](https://uplifttowergame.com): my take on SimTower, free in your browser
-- [Keys Wizard](https://keys.antoniwan.online): teaches you songs on a MIDI keyboard, in your browser
-- [Unblinking](https://github.com/antoniwan/unblinking-desktop): a small eye on your desktop that watches you through your webcam
+- [Chronicle of Remembrance](https://www.stronghandssoftheart.com/games#chronicle-of-remembrance): a 3D action RPG in a world of blocks. Early days
+- [Uplift](https://uplifttowergame.com): a cozy tower-building game, free in your browser
+- [Cute Dragons X](https://cute-dragons-x.vercel.app): a cozy 3D dragon game for kids, made with my family
+- [Rescue Copter X](https://www.stronghandssoftheart.com/games#rescue-copter-x): an arcade helicopter rescue game
 - [The Object](https://the-object.antoniwan.online): an art piece about first contact
+
+Tools:
+
+- [Fermata](https://www.stronghandssoftheart.com/tools#fermata): a Mac app for practising songs on piano or guitar. Coming soon
+- [Sky First Oil Painting](https://sfop.stronghandssoftheart.com): practise wet-on-wet oil painting in your browser
+- [Keys Wizard](https://keys.antoniwan.online): learn songs on a MIDI keyboard, in your browser
+- [Peak Hold](https://github.com/antoniwan/peak-hold): a desktop decibel meter that holds the loudest sound
+- [Unblinking](https://github.com/antoniwan/unblinking-desktop): a small eye on your desktop that watches you through your webcam
 
 [antoniwan.online](https://antoniwan.online) · [Projects](https://antoniwan.online/projects) · [LinkedIn](https://www.linkedin.com/in/antoniwan) · [Bluesky](https://bsky.app/profile/antoniwan.online)
