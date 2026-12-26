@@ -16,7 +16,7 @@ Games:
 
 Tools:
 
-- [Fermata](https://www.stronghandssoftheart.com/tools#fermata): a Mac app for practising songs on piano or guitar. Coming soon
+- [Fermata](https://www.stronghandssoftheart.com/tools#fermata): a Mac app for practising songs on piano or guitar. In progress
 - [Sky First Oil Painting](https://sfop.stronghandssoftheart.com): practise wet-on-wet oil painting in your browser
 - [Keys Wizard](https://keys.antoniwan.online): learn songs on a MIDI keyboard, in your browser
 - [Peak Hold](https://github.com/antoniwan/peak-hold): a desktop decibel meter that holds the loudest sound
