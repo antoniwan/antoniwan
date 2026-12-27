@@ -9,10 +9,10 @@ Games:
 
 - [Uplift](https://uplifttowergame.com): a cozy tower-building game, free in your browser
 - [The Object](https://the-object.antoniwan.online): an art piece about first contact
-- [Lifesworn](https://lifesworn.com): a 3D action RPG where you make your own champion. Coming to Steam, with a demo
 - [Chronicle of Remembrance](https://www.stronghandssoftheart.com/games#chronicle-of-remembrance): a 3D action RPG in a world of blocks. Early days
 - [Cute Dragons X](https://cute-dragons-x.stronghandssoftheart.com): a cozy 3D dragon game for kids, made with my family
 - [Rescue Copter X](https://www.stronghandssoftheart.com/games#rescue-copter-x): an arcade helicopter rescue game
+- [Lifesworn](https://lifesworn.com): a 3D action RPG where you make your own champion. On pause for now
 
 Tools:
 
