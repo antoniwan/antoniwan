@@ -3,23 +3,10 @@
   <img alt="Antonio Rodríguez Martínez" src="assets/name-light.svg" width="640">
 </picture>
 
-Technical program manager by day. The rest of the time I make games and small tools: I make the calls, and AI agents write the code. I write at [Notes](https://notes.antoniwan.online), which now has a [Field Guide](https://notes.antoniwan.online/field-guide), short entries on concepts, values, and beliefs. From Puerto Rico.
+Technical program manager, and a former CTO. I don't write the code anymore: AI agents write it, and I make the engineering calls. That means what to build, how it's shaped, how it's tested, and when it ships.
 
-Games:
+Most of my repositories are private. The ones here are the sources of my sites and a few small tools.
 
-- [Uplift](https://uplifttowergame.com): a cozy tower-building game, free in your browser
-- [The Object](https://the-object.antoniwan.online): an art piece about first contact
-- [Chronicle of Remembrance](https://www.stronghandssoftheart.com/games#chronicle-of-remembrance): a 3D action RPG in a world of blocks. Early days
-- [Cute Dragons X](https://cute-dragons-x.stronghandssoftheart.com): a cozy 3D dragon game for kids, made with my family
-- [Rescue Copter X](https://www.stronghandssoftheart.com/games#rescue-copter-x): an arcade helicopter rescue game
-- [Lifesworn](https://lifesworn.com): a 3D action RPG where you make your own champion. On pause for now
+I mostly work in TypeScript, Astro, Rust, Godot, and Swift.
 
-Tools:
-
-- [Sky First Oil Painting](https://sfop.stronghandssoftheart.com): practise wet-on-wet oil painting in your browser
-- [Keys Wizard](https://keys.antoniwan.online): learn songs on a MIDI keyboard, in your browser
-- [Peak Hold](https://github.com/antoniwan/peak-hold): a desktop decibel meter that holds the loudest sound
-- [Unblinking](https://github.com/antoniwan/unblinking-desktop): a small eye on your desktop that watches you through your webcam
-- [Fermata](https://www.stronghandssoftheart.com/tools#fermata): a Mac app for practising songs on piano or guitar. In progress
-
-[antoniwan.online](https://antoniwan.online) · [Projects](https://antoniwan.online/projects) · [LinkedIn](https://www.linkedin.com/in/antoniwan) · [Bluesky](https://bsky.app/profile/antoniwan.online)
+Everything else I make, the games, the tools, and the writing, is at [antoniwan.online](https://antoniwan.online).
