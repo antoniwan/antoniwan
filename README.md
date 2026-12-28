@@ -7,6 +7,26 @@ Technical program manager at Stanley Black & Decker, in SBD Digital: the web pla
 
 Agents write most of the code now, mine included. That part isn't special anymore. What still separates good work from a pile of output is the boring stuff: knowing what done looks like, understanding what you ship, and keeping changes small enough to check.
 
+### Play
+
+- [Uplift](https://uplifttowergame.com): a cozy tower-building game, my take on SimTower. Free in your browser.
+- [The Object](https://the-object.antoniwan.online): an art piece about first contact, a liquid thing you can touch. Free in your browser. Rust and WebAssembly.
+
+### Right now
+
+**Learning.** Reading Addy Osmani and nodding a lot: most of it is common sense, which is exactly why it's worth writing down. Also learning to read the code agents write for me, line by line, until I can explain it.
+
+**Building.**
+- [Chronicle of Remembrance](https://www.stronghandssoftheart.com/games#chronicle-of-remembrance): a 3D action RPG in a world of blocks. Godot.
+- [Cute Dragons X](https://cute-dragons-x.stronghandssoftheart.com): a cozy 3D dragon game for kids, made with my family. Godot.
+- [Rescue Copter X](https://www.stronghandssoftheart.com/games#rescue-copter-x): an arcade rescue game. Godot.
+- [Fermata](https://www.stronghandssoftheart.com/tools#fermata): a Mac app for practising songs. Swift and SwiftUI.
+
+**Exploring.** Unreal Engine 5 and C++, with a second take on Rescue Copter X.
+
+**Paying for, and why.**
+<!-- TODO: Antonio's list of paid subscriptions and services, with his reasons. Do not merge until this is filled or removed. -->
+
 ### Common sense, done every time
 
 None of this is new. The hard part is doing it on every change, when an agent makes skipping it feel free.
@@ -17,11 +37,6 @@ None of this is new. The hard part is doing it on every change, when an agent ma
 - **Clear over clever.** Code does what it says, with no hidden side effects. Documentation is part of the work.
 - **Systems over shortcuts.** Debt compounds.
 - **Say when AI did the work.**
-
-### Play
-
-- [Uplift](https://uplifttowergame.com): a cozy tower-building game, my take on SimTower. Free in your browser.
-- [The Object](https://the-object.antoniwan.online): an art piece about first contact, a liquid thing you can touch. Free in your browser. Rust and WebAssembly.
 
 ### What Rust taught me
 
