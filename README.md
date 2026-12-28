@@ -11,8 +11,11 @@ Technical program manager. Former CTO.
 
 So I'm learning to read the code agents write for me, file by file, folder by folder, until I can explain it. More and more, I use finite state machines to understand what they're building: every state a thing can be in, and what moves it from one to the next.
 
-The rest is common sense. I'm reading Addy Osmani and nodding a lot. None of it is new. The hard part is doing it on every change, when an agent makes skipping it feel free.
+I'm reading Addy Osmani and nodding a lot. My biggest take so far: keeping information in silos hurts everyone. Sharing is caring, teamwork works, and sharing is the gold standard now.
 
+The rest is common sense. None of it is new. The hard part is doing it on every change, when an agent makes skipping it feel free.
+
+- **Share what you know.** Write it where the next person, or agent, will find it.
 - **Understand what you ship.** If I can't explain it, I'm not finished with it.
 - **Write down what done looks like** before anyone, human or agent, writes a line.
 - **Small changes.** Reviewed, tested, signed, easy to undo.
