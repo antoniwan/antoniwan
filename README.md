@@ -3,23 +3,19 @@
   <img alt="Antonio Rodríguez Martínez" src="assets/name-light.svg" width="640">
 </picture>
 
-Technical program manager by day. The rest of the time I make games and small tools: I make the calls, and AI agents write the code. I write at [Notes](https://notes.antoniwan.online), which now has a [Field Guide](https://notes.antoniwan.online/field-guide), short entries on concepts, values, and beliefs. From Puerto Rico.
+Technical program manager at Stanley Black & Decker, in SBD Digital: the web platform, shared services, and design systems behind the brands' sites and apps. Former CTO.
 
-Games:
+I don't write code by hand anymore. AI agents write it while I direct them, and I own the rest: specs and acceptance criteria, architecture, review, tests, and the call on what not to build yet. [I Don't Write the Code](https://notes.antoniwan.online/p/i-dont-write-the-code) explains how.
 
-- [Uplift](https://uplifttowergame.com): a cozy tower-building game, free in your browser
-- [The Object](https://the-object.antoniwan.online): an art piece about first contact
-- [Lifesworn](https://lifesworn.com): a 3D action RPG where you make your own champion. Coming to Steam, with a demo
-- [Chronicle of Remembrance](https://www.stronghandssoftheart.com/games#chronicle-of-remembrance): a 3D action RPG in a world of blocks. Early days
-- [Cute Dragons X](https://cute-dragons-x.stronghandssoftheart.com): a cozy 3D dragon game for kids, made with my family
-- [Rescue Copter X](https://www.stronghandssoftheart.com/games#rescue-copter-x): an arcade helicopter rescue game
+How I work in these repos:
 
-Tools:
+- Small pull requests, each reviewed before it merges, with signed commits.
+- In most repos, a plain-language changelog and an `AGENTS.md` that tells agents what to keep in step.
+- An `llms.txt` on every site, built from the same data as its pages.
+- Agent skills I design, shared across every project.
 
-- [Sky First Oil Painting](https://sfop.stronghandssoftheart.com): practise wet-on-wet oil painting in your browser
-- [Keys Wizard](https://keys.antoniwan.online): learn songs on a MIDI keyboard, in your browser
-- [Peak Hold](https://github.com/antoniwan/peak-hold): a desktop decibel meter that holds the loudest sound
-- [Unblinking](https://github.com/antoniwan/unblinking-desktop): a small eye on your desktop that watches you through your webcam
-- [Fermata](https://www.stronghandssoftheart.com/tools#fermata): a Mac app for practising songs on piano or guitar. In progress
+What I build with: Godot and GDScript for games; TypeScript with Astro, Vite, SolidJS, and React for the web; Rust for desktop apps and WebAssembly; Swift and SwiftUI for the Mac.
 
-[antoniwan.online](https://antoniwan.online) · [Projects](https://antoniwan.online/projects) · [LinkedIn](https://www.linkedin.com/in/antoniwan) · [Bluesky](https://bsky.app/profile/antoniwan.online)
+Everything I make, with what each one is, lives at [antoniwan.online/projects](https://antoniwan.online/projects).
+
+[antoniwan.online](https://antoniwan.online) · [Notes](https://notes.antoniwan.online) · [LinkedIn](https://www.linkedin.com/in/antoniwan) · [Bluesky](https://bsky.app/profile/antoniwan.online)
