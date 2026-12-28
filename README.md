@@ -15,13 +15,12 @@ I'm reading Addy Osmani and nodding a lot. My biggest take so far: keeping infor
 
 The rest is common sense. None of it is new. The hard part is doing it on every change, when an agent makes skipping it feel free.
 
-- **Share what you know.** Write it where the next person, or agent, will find it.
+- **Share what you know.** Write it down, explain the decision, and open the code where you can.
 - **Understand what you ship.** If I can't explain it, I'm not finished with it.
 - **Write down what done looks like** before anyone, human or agent, writes a line.
 - **Small changes.** Reviewed, tested, signed, easy to undo.
 - **Clear over clever.** Code does what it says, with no hidden side effects. Documentation is part of the work.
 - **Systems over shortcuts.** Debt compounds.
-- **Sharing is caring.** Siloed knowledge hurts a team. Write it down, explain the decision, open the code where you can. Teamwork works, and sharing is the gold standard now.
 - **Say when AI did the work.**
 
 ### Words
