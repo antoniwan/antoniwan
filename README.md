@@ -3,7 +3,7 @@
   <img alt="Antonio Rodríguez Martínez" src="assets/name-light.svg" width="640">
 </picture>
 
-Technical program manager. Former CTO. Agents write most of the code now, mine included, and that part isn't special anymore. What still separates good work from a pile of output is the boring stuff.
+Technical program manager. Former CTO.
 
 ### How I work
 
