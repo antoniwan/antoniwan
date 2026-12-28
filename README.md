@@ -61,12 +61,13 @@ Exploring:
 
 Everything else I make lives at [antoniwan.online/projects](https://antoniwan.online/projects).
 
-### What I pay for, and why
+### What I pay for, and what I don't
 
 Very little, especially now that I can build my own simpler versions of things.
 
 - **Claude Ultra**, running Opus 5.6: the agents that write my code.
 - **Songsterr** and **Ultimate Guitar**: tabs, for playing guitar.
+- **[LM Studio](https://lmstudio.ai)**: free. I'm trying out local models with it on my new laptop, lately [Muse Glimmer 1.5](https://lmstudio.ai/models/meta/muse-glimmer-1.5) and [Inkling 2 Mini](https://lmstudio.ai/models/thinkingmachines/inkling-2-mini). Where is this headed? I have no idea yet.
 
 This is a /uses list, the idea [Wes Bos](https://wesbos.com) started at [uses.tech](https://uses.tech). His work has shaped mine for years.
 
