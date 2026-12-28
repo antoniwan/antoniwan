@@ -39,10 +39,14 @@ The rest are in my [Field Guide](https://notes.antoniwan.online/field-guide).
 
 ### What I'm making
 
-Play now, free in your browser:
+More and more, my work leans creative: music, writing, world-building, drawing with pencil and paper. You can see it in what I build.
 
+Open now, free in your browser:
+
+- [Sky First Oil Painting](https://sfop.stronghandssoftheart.com): practise wet-on-wet landscapes. Mix paint, load a brush, and follow a guided painting or paint freely.
 - [Uplift](https://uplifttowergame.com): a cozy tower-building game, my take on SimTower.
 - [The Object](https://the-object.antoniwan.online): an art piece about first contact, a liquid thing you can touch. Rust and WebAssembly.
+- [Keys Wizard](https://keys.antoniwan.online): learn songs on a MIDI keyboard. The notes fall, and the song waits until you play the right one.
 
 Building:
 
