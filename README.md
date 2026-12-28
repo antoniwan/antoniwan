@@ -26,11 +26,9 @@ On the side, I'm reading Addy Osmani and nodding a lot: most of it is common sen
 
 **Exploring.** Unreal Engine 5 and C++, with a second take on Rescue Copter X.
 
-**What I use and pay for, and why.** A /uses list, the idea [Wes Bos](https://wesbos.com) started at [uses.tech](https://uses.tech). His work has shaped mine for years.
-- **Claude Ultra**, with Opus 5.6: the AI agents that write my code.
-- **Songsterr** and **Ultimate Guitar**: tabs for the songs I'm practising.
-
-That's nearly all of it. I pay for very few subscriptions, especially now that I can build my own simpler solutions.
+**What I pay for, and why.** Very little, especially now that I can build my own simpler versions of things. A /uses list, the idea [Wes Bos](https://wesbos.com) started at [uses.tech](https://uses.tech). His work has shaped mine for years.
+- **Claude Ultra**, running Opus 5.6: the agents that write my code.
+- **Songsterr** and **Ultimate Guitar**: tabs, for playing guitar.
 
 ### Common sense, done every time
 
