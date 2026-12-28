@@ -5,9 +5,11 @@
 
 Technical program manager. Former CTO.
 
+Everything is changing fast, probably faster than this page. What I'm learning changes too: some of the books I bought are never getting read, because the question moved before I opened them. So this is where I am in December 2026, not where I'll stay.
+
 ### How I work
 
-[Unblinking](https://github.com/antoniwan/unblinking-desktop) was my exploration into Rust: a small eye on your desktop that watches you through your webcam. Vibe-coding it was easy. Reading it wasn't. I couldn't follow my own source code, and not understanding what I'd made frustrated me more than any bug.
+One thing hasn't changed: I want to understand what I make. [Unblinking](https://github.com/antoniwan/unblinking-desktop) reminded me. It's a small eye on your desktop that watches you through your webcam, and it was my way into Rust. Vibe-coding it was easy. Reading it wasn't. I couldn't follow my own source code, and that frustrated me more than any bug.
 
 So I'm learning to read the code agents write for me, file by file, folder by folder, until I can explain it. More and more, I use finite state machines to understand what they're building: every state a thing can be in, and what moves it from one to the next.
 
