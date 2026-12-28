@@ -21,6 +21,7 @@ The rest is common sense. None of it is new. The hard part is doing it on every 
 - **Small changes.** Reviewed, tested, signed, easy to undo.
 - **Clear over clever.** Code does what it says, with no hidden side effects. Documentation is part of the work.
 - **Systems over shortcuts.** Debt compounds.
+- **Sharing is caring.** Siloed knowledge hurts a team. Write it down, explain the decision, open the code where you can. Teamwork works, and sharing is the gold standard now.
 - **Say when AI did the work.**
 
 ### Words
