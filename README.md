@@ -27,7 +27,7 @@ The rest is common sense. None of it is new. The hard part is doing it on every 
 
 What I'm learning most about right now isn't code. It's words: what they mean, where their definitions came from, and whether those definitions hold up when I push on them. It makes a lot of everything else feel small.
 
-- [Vastitas Omniparens](https://notes.antoniwan.online/p/presenting-vastitas-omniparens): I spent twenty years looking for a name for literally everything. It was already sitting in a Roman poem.
+- [Vastitas Omniparens](https://notes.antoniwan.online/p/presenting-vastitas-omniparens): a name for literally everything, the known and the unknown. Say it when you need to remember how small you are.
 - [Redefining God](https://notes.antoniwan.online/p/redefining-god): keep love, retire the God who picks sides. That meant defining love first.
 - [Enchildification](https://notes.antoniwan.online/field-guide/concepts/enchildification): my word for a culture that keeps grown adults childish, one game mechanic at a time.
 - [Whole adult](https://notes.antoniwan.online/field-guide/concepts/whole-adult): the other side of it. A whole adult owns what they did not cause.
