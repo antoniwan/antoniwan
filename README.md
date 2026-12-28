@@ -24,13 +24,13 @@ The rest is common sense. I'm reading Addy Osmani and nodding a lot. None of it 
 
 What I'm learning most about right now isn't code. It's words: what they mean, where their definitions came from, and whether those definitions hold up when I push on them. It makes a lot of everything else feel small.
 
-What I find goes into my [Field Guide](https://notes.antoniwan.online/field-guide). A few entries:
+- [Vastitas Omniparens](https://notes.antoniwan.online/p/presenting-vastitas-omniparens): I spent twenty years looking for a name for literally everything. It was already sitting in a Roman poem.
+- [Redefining God](https://notes.antoniwan.online/p/redefining-god): keep love, retire the God who picks sides. That meant defining love first.
+- [Enchildification](https://notes.antoniwan.online/field-guide/concepts/enchildification): my word for a culture that keeps grown adults childish, one game mechanic at a time.
+- [Whole adult](https://notes.antoniwan.online/field-guide/concepts/whole-adult): the other side of it. A whole adult owns what they did not cause.
+- [Precision](https://notes.antoniwan.online/field-guide/values/precision): not saying "always" when I mean "sometimes." In code, the thing works the way I said it would.
 
-- [Feedback is king.](https://notes.antoniwan.online/field-guide/beliefs#g-work) Feedback from people who know more than you, flattering or not, always levels up the work.
-- [Systems and procedures.](https://notes.antoniwan.online/field-guide/beliefs#g-work) A good system keeps working on the days talent and motivation don't show up.
-- [Questions are the root of knowledge.](https://notes.antoniwan.online/field-guide/beliefs#g-learning) The question matters most when you think you already know.
-- [I'm going to make mistakes.](https://notes.antoniwan.online/field-guide/beliefs#g-mistakes) Treating one as information, not a verdict, is what lets you keep trying.
-- [Pragmatism over pride](https://notes.antoniwan.online/field-guide/values/pragmatism-over-pride) and [precision](https://notes.antoniwan.online/field-guide/values/precision).
+The rest are in my [Field Guide](https://notes.antoniwan.online/field-guide).
 
 ### What I'm making
 
