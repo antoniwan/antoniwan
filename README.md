@@ -14,7 +14,9 @@ Agents write most of the code now, mine included. That part isn't special anymor
 
 ### Right now
 
-**Learning.** Reading Addy Osmani and nodding a lot: most of it is common sense, which is exactly why it's worth writing down. Also learning to read the code agents write for me, line by line, until I can explain it.
+**Learning.** Words, mostly: what they mean, where their definitions came from, and whether those definitions hold up when I push on them. It makes a lot of everything else feel small. What I find goes into my [Field Guide](https://notes.antoniwan.online/field-guide).
+
+On the side, I'm reading Addy Osmani and nodding a lot: most of it is common sense, which is exactly why it's worth writing down. And I'm learning to read the code agents write for me, line by line, until I can explain it.
 
 **Building.**
 - [Chronicle of Remembrance](https://www.stronghandssoftheart.com/games#chronicle-of-remembrance): a 3D action RPG in a world of blocks. Godot.
