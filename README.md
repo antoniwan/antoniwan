@@ -5,11 +5,11 @@
 
 Technical program manager at Stanley Black & Decker, in SBD Digital: the web platform, shared services, and design systems behind the brands' sites and apps. Former CTO.
 
-I don't write code by hand anymore. AI agents write it while I direct them, and I own the rest: specs and acceptance criteria, architecture, review, tests, and the call on what not to build yet. [I Don't Write the Code](https://notes.antoniwan.online/p/i-dont-write-the-code) explains how.
+Agents write most of the code now, mine included. That part isn't special anymore. What still separates good work from a pile of output is the boring stuff: knowing what done looks like, understanding what you ship, and keeping changes small enough to check.
 
 ### Common sense, done every time
 
-None of this is new. The hard part is doing it on every change, especially when an agent makes skipping it feel free.
+None of this is new. The hard part is doing it on every change, when an agent makes skipping it feel free.
 
 - **Understand what you ship.** If I can't read and explain the code, it isn't done, no matter who wrote it.
 - **Write down what done looks like** before anyone, human or agent, writes a line.
