@@ -24,7 +24,7 @@ Agents write most of the code now, mine included. That part isn't special anymor
 
 **Exploring.** Unreal Engine 5 and C++, with a second take on Rescue Copter X.
 
-**Paying for, and why.**
+**What I use and pay for, and why.** A /uses list, the idea [Wes Bos](https://wesbos.com) started at [uses.tech](https://uses.tech). His work has shaped mine for years.
 <!-- TODO: Antonio's list of paid subscriptions and services, with his reasons. Do not merge until this is filled or removed. -->
 
 ### Common sense, done every time
