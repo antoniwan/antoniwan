@@ -3,7 +3,7 @@
   <img alt="Antonio Rodríguez Martínez" src="assets/name-light.svg" width="640">
 </picture>
 
-Technical program manager at Stanley Black & Decker, in SBD Digital: the web platform, shared services, and design systems behind the brands' sites and apps. Former CTO.
+Technical program manager. Former CTO.
 
 Agents write most of the code now, mine included. That part isn't special anymore. What still separates good work from a pile of output is the boring stuff: knowing what done looks like, understanding what you ship, and keeping changes small enough to check.
 
