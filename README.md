@@ -5,7 +5,7 @@
 
 Technical program manager. Former CTO.
 
-Everything is changing faster than these GitHub profiles are. Some books I bought to keep up will never get read. So, what type of work are you doing nowadays? Here's mine, as of December 2026.
+I feel like our environments are changing faster than these GitHub profiles. I'm not writing the source code anymore. Some books I bought to keep up will never get read. So, what type of work are you doing nowadays?
 
 ### What I'm making
 
