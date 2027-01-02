@@ -5,7 +5,7 @@
 
 Technical program manager. Former CTO.
 
-I feel like our environments are changing faster than these GitHub profiles. I'm not writing the source code anymore. Some books I bought to keep up will never get read. So, what type of work are you doing nowadays?
+I feel like our environments are changing faster than these GitHub profiles. Some books I bought to keep up will never get read. So, what type of work are you doing nowadays?
 
 ### What I'm making
 
@@ -47,7 +47,5 @@ The rest is common sense, and Addy Osmani keeps reminding me of it: share what y
 ### What I pay for, and what I don't
 
 Very little, now that I can build my own simpler versions of things: **Claude Ultra** (Opus 5.6) for code, **Songsterr** and **Ultimate Guitar** for tabs. [LM Studio](https://lmstudio.ai) is free, and I'm trying [Muse Glimmer 1.5](https://lmstudio.ai/models/meta/muse-glimmer-1.5) and [Inkling 2 Mini](https://lmstudio.ai/models/thinkingmachines/inkling-2-mini) on it. Where is this headed? I have no idea yet.
-
-[Wes Bos](https://wesbos.com) started the /uses list idea at [uses.tech](https://uses.tech). His work has shaped mine for years.
 
 [Everything I make](https://antoniwan.online/projects) · [LinkedIn](https://www.linkedin.com/in/antoniwan) · [Bluesky](https://bsky.app/profile/antoniwan.online)
