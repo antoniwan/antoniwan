@@ -5,7 +5,7 @@
 
 Technical program manager. Former CTO.
 
-I feel like our environments are changing faster than these GitHub profiles. Some books I bought to keep up will never get read. So, what type of work are you doing nowadays?
+I feel like our environments and work are changing faster than these GitHub profiles. Some books I bought to keep up will never get read. So, what type of work are you doing nowadays?
 
 ### What I'm making
 

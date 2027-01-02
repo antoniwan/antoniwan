@@ -5,7 +5,7 @@
 
 Technical program manager. Former CTO.
 
-I feel like our environments are changing faster than these GitHub profiles. Some books I bought to keep up will never get read. So, what type of work are you doing nowadays?
+I feel like our environments and work are changing faster than these GitHub profiles. Some books I bought to keep up will never get read. So, what type of work are you doing nowadays?
 
 - **Open now:** [Sky First Oil Painting](https://sfop.stronghandssoftheart.com) · [Uplift](https://uplifttowergame.com) · [The Object](https://the-object.antoniwan.online) · [Keys Wizard](https://keys.antoniwan.online) · [Notes](https://notes.antoniwan.online)
 - **Building:** [Chronicle of Remembrance](https://www.stronghandssoftheart.com/games#chronicle-of-remembrance) · [Cute Dragons X](https://cute-dragons-x.stronghandssoftheart.com) · [Rescue Copter X](https://www.stronghandssoftheart.com/games#rescue-copter-x) · [Fermata](https://www.stronghandssoftheart.com/tools#fermata)
