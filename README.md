@@ -17,6 +17,7 @@ Open now, free in your browser:
 - [Uplift](https://uplifttowergame.com): a cozy tower-building game, my take on SimTower.
 - [The Object](https://the-object.antoniwan.online): an art piece about first contact, a liquid thing you can touch.
 - [Keys Wizard](https://keys.antoniwan.online): learn songs on a MIDI keyboard. The song waits until you play the right note.
+- [Notes](https://notes.antoniwan.online): my essays on fatherhood, philosophy, culture, and work, in English and Spanish.
 
 Building:
 
@@ -27,7 +28,7 @@ Building:
 
 ### Words
 
-My main passion right now: what words mean, and whether their definitions hold up when I push on them. From [Notes](https://notes.antoniwan.online) and its [Field Guide](https://notes.antoniwan.online/field-guide):
+My main passion right now: what words mean, and whether their definitions hold up when I push on them. From Notes and its [Field Guide](https://notes.antoniwan.online/field-guide):
 
 - [Vastitas Omniparens](https://notes.antoniwan.online/p/presenting-vastitas-omniparens): a name for literally everything. Say it when you need to remember how small you are.
 - [Redefining God](https://notes.antoniwan.online/p/redefining-god): keep love, retire the God who picks sides.
