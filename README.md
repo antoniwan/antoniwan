@@ -17,7 +17,7 @@ Open now, free in your browser:
 - [Uplift](https://uplifttowergame.com): a cozy tower-building game, my take on SimTower.
 - [The Object](https://the-object.antoniwan.online): an art piece about first contact, a liquid thing you can touch.
 - [Keys Wizard](https://keys.antoniwan.online): learn songs on a MIDI keyboard. The song waits until you play the right note.
-- [Notes](https://notes.antoniwan.online): my essays on fatherhood, philosophy, culture, and work, in English and Spanish.
+- [Notes](https://notes.antoniwan.online): my essays on fatherhood, philosophy, culture, and work. Some are in Spanish too.
 
 Building:
 
